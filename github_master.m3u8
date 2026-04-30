@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="eng",NAME="English",DEFAULT=YES,AUTOSELECT=YES,URI="https://raw.githubusercontent.com/griti34s/e50b110f0c632afb/refs/heads/master/audio_0/github_playlist.m3u8?_cb=1777559049"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="jpn",NAME="Japanese",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/griti34s/e50b110f0c632afb/refs/heads/master/audio_1/github_playlist.m3u8?_cb=1777559049"
+#EXT-X-STREAM-INF:BANDWIDTH=500000,RESOLUTION=720x480,AUDIO="audio-group"
+github_playlist.m3u8?_cb=1777559049
